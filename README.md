@@ -1,2 +1,2 @@
 # Servidormineguedes
-Servidor de mine da galera do miau 
+Servidor de mine 
